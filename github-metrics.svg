@@ -333,8 +333,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Prelude 9B open European model</div>
-                                <div class="date">3 Dec 2026</div>
+                                <div class="title">My OpenAI Dot made a discovery without me asking</div>
+                                <div class="date">4 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -342,8 +342,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">macOS 27.3: New "Accessibility" Permission Warning Is Beyond Ridiculous</div>
-                                <div class="date">3 Dec 2026</div>
+                                <div class="title">What broke when I enabled PQC for Git and SSH</div>
+                                <div class="date">4 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -351,8 +351,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">NixOS 26.11</div>
-                                <div class="date">3 Dec 2026</div>
+                                <div class="title">OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]</div>
+                                <div class="date">4 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -360,8 +360,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090</div>
-                                <div class="date">3 Dec 2026</div>
+                                <div class="title">BetterSPICE is a free, open-source SPICE circuit simulator</div>
+                                <div class="date">4 Dec 2026</div>
                             </div>
                         </div>
                     </section>
@@ -377,7 +377,7 @@
                 <div class="row">
                     <section class="largeable-column-fields">
                         <div class="field" style="padding-left: 31px">
-                            <b style="color: #00CBB0">Your fortune: ｷﾀ━━━━━━(ﾟ∀ﾟ)━━━━━━ !!!!</b>
+                            <b style="color: #7FEC11">Your fortune: Bad Luck</b>
                         </div>
                     </section>
                 </div>
@@ -402,7 +402,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 3 Dec 2026, 19:38:37 (timezone America/New_York) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 5 Dec 2026, 01:59:44 (timezone America/New_York) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
