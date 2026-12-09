@@ -333,7 +333,7 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Ten years ago I asked HN for help</div>
+                                <div class="title">Anneal – Formal verification for Rust programs in Lean 4</div>
                                 <div class="date">8 Dec 2026</div>
                             </div>
                         </div>
@@ -342,8 +342,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Thank You HN: Six Years of Mathematics</div>
-                                <div class="date">7 Dec 2026</div>
+                                <div class="title">Kodak Revives Microfilm for Long-Term Records Preservation</div>
+                                <div class="date">9 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -351,8 +351,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Unprivileged users can hijack TCP ports on Linux kernels since 4.11</div>
-                                <div class="date">7 Dec 2026</div>
+                                <div class="title">Nano Banana 3</div>
+                                <div class="date">8 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -360,8 +360,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'</div>
-                                <div class="date">7 Dec 2026</div>
+                                <div class="title">The 10 Levels of Shader Math</div>
+                                <div class="date">5 Dec 2026</div>
                             </div>
                         </div>
                     </section>
@@ -377,7 +377,7 @@
                 <div class="row">
                     <section class="largeable-column-fields">
                         <div class="field" style="padding-left: 31px">
-                            <b style="color: #7FEC11">Your fortune: Bad Luck</b>
+                            <b style="color: #0893E1">Your fortune: You will meet a dark handsome stranger</b>
                         </div>
                     </section>
                 </div>
@@ -402,7 +402,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 8 Dec 2026, 05:30:56 (timezone America/New_York) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 9 Dec 2026, 05:40:37 (timezone America/New_York) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
