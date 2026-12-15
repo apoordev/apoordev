@@ -333,8 +333,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">GitHub Sponsors is still not paying thousands of dollars to open source devs</div>
-                                <div class="date">14 Dec 2026</div>
+                                <div class="title">Researcher releases iOS zero-day after no response from Apple</div>
+                                <div class="date">15 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -342,8 +342,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">DeepSeek-v4.1-Flash-1214</div>
-                                <div class="date">14 Dec 2026</div>
+                                <div class="title">Fibmalloc, the new fastest general-purpose memory allocator</div>
+                                <div class="date">15 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -351,8 +351,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log</div>
-                                <div class="date">14 Dec 2026</div>
+                                <div class="title">The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB</div>
+                                <div class="date">15 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -360,8 +360,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Advent of NT4</div>
-                                <div class="date">14 Dec 2026</div>
+                                <div class="title">Ask HN: How do I stop getting dumber</div>
+                                <div class="date">15 Dec 2026</div>
                             </div>
                         </div>
                     </section>
@@ -377,7 +377,7 @@
                 <div class="row">
                     <section class="largeable-column-fields">
                         <div class="field" style="padding-left: 31px">
-                            <b style="color: #2A56FB">Your fortune: Better not tell you now</b>
+                            <b style="color: #6023F8">Your fortune: Outlook good</b>
                         </div>
                     </section>
                 </div>
@@ -402,7 +402,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 14 Dec 2026, 08:24:40 (timezone America/New_York) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 15 Dec 2026, 14:06:52 (timezone America/New_York) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
